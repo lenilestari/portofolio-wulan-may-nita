@@ -484,6 +484,7 @@ https://templatemo.com/tm-593-personal-shape
             position: relative;
             max-width: 900px;
             padding: 0 2rem;
+            margin-top: 5%;
         }
 
         .hero-subtitle {
@@ -511,8 +512,8 @@ https://templatemo.com/tm-593-personal-shape
         }
 
         .hero .subtitle {
-            font-size: 1.3rem;
-            margin-bottom: 3rem;
+            font-size: 1.5rem;
+            /* margin-bottom: 3rem; */
             opacity: 0;
             transform: translateY(30px);
             animation: fadeInUp 1s ease 0.6s forwards;
@@ -539,6 +540,7 @@ https://templatemo.com/tm-593-personal-shape
             border: 2px solid rgba(255, 255, 255, 0.3);
             backdrop-filter: blur(10px);
             letter-spacing: 0.5px;
+            margin-top: 5%; 
         }
 
         .cta-button:hover {
@@ -656,7 +658,7 @@ https://templatemo.com/tm-593-personal-shape
         .about-image {
             width: 100%;
             height: 500px;
-            background: url('images/smiling-girl-computer-desktop.jpg') center/cover;
+            background: url('images/wulan.png') center/cover;
             border-radius: 30px;
             position: relative;
             overflow: hidden;
@@ -665,7 +667,7 @@ https://templatemo.com/tm-593-personal-shape
             transition: transform 0.4s ease;
         }
 
-        .about-image:hover {
+        /* .about-image:hover {
             transform: rotate(0deg) scale(1.02);
         }
 
@@ -682,7 +684,7 @@ https://templatemo.com/tm-593-personal-shape
 
         .about-image:hover::before {
             opacity: 0.7;
-        }
+        } */
 
         .about-image::after {
 
@@ -708,7 +710,7 @@ https://templatemo.com/tm-593-personal-shape
             display: flex;
             gap: 1rem;
             flex-wrap: wrap;
-            margin-top: 3rem;
+            margin-top: 2rem;
         }
 
         .skill-tag {
@@ -775,11 +777,11 @@ https://templatemo.com/tm-593-personal-shape
         }
 
         .portfolio-item:nth-child(1) .portfolio-image {
-            background-image: url('images/working-business-women.jpg');
+            background-image: url('images/wul2.jpeg');
         }
 
         .portfolio-item:nth-child(2) .portfolio-image {
-            background-image: url('images/computer-desk-stickers.jpg');
+            background-image: url('images/wul.jpeg');
         }
 
         .portfolio-item:nth-child(3) .portfolio-image {
@@ -809,9 +811,9 @@ https://templatemo.com/tm-593-personal-shape
             transition: all 0.3s ease;
         }
 
-        .portfolio-item:hover .portfolio-image::before {
+        /* .portfolio-item:hover .portfolio-image::before {
             background: linear-gradient(135deg, rgba(52, 116, 51, 0.4) 0%, rgba(160, 200, 120, 0.3) 100%);
-        }
+        } */
 
         .portfolio-content {
             padding: 2rem;
@@ -1189,7 +1191,7 @@ https://templatemo.com/tm-593-personal-shape
             }
         }
 
-        @media (max-width: 480px) {
+@media (max-width: 480px) {
             .hero h1 {
                 font-size: 2.5rem;
             }
@@ -1206,3 +1208,56 @@ https://templatemo.com/tm-593-personal-shape
                 padding: 0 1rem;
             }
         }
+
+        /* Resume Section */
+        .resume { background: var(--bg-secondary); }
+        .resume-content ul { margin: 1rem 0 0 1.25rem; color: var(--text-secondary); }
+        .resume-content li { margin-bottom: 0.5rem; }
+        .resume .meta { color: var(--text-secondary); margin: 0.25rem 0 0.75rem; }
+
+        .resume-timeline {
+            position: relative;
+            margin-top: 1rem;
+            padding-left: 1.5rem;
+        }
+
+        .resume-timeline::before {
+            content: '';
+            position: absolute;
+            left: 10px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, rgba(37,95,56,0.2), rgba(160,200,120,0.3));
+        }
+
+        .timeline-item {
+            position: relative;
+            background: var(--bg-card);
+            border: 1px solid rgba(37, 95, 56, 0.15);
+            border-radius: 16px;
+            padding: 1.25rem 1.5rem;
+            margin: 0 0 1.5rem 1rem;
+            box-shadow: var(--shadow-lg);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .timeline-item:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-2xl);
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -19px;
+            top: 20px;
+            width: 12px;
+            height: 12px;
+            background: var(--primary-color);
+            border: 3px solid #fff;
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px rgba(52, 116, 51, 0.1);
+        }
+
+        .timeline-item h4 { margin: 0 0 0.25rem; font-weight: 600; }
